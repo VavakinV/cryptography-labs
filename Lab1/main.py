@@ -1,5 +1,7 @@
 def is_prime(n: int):
-    if n == 1:
+    if n < 2:
+        return False
+    if n % 2 == 0:
         return False
     
     for d in range(2, min(int(n**0.5)+1, n)):
