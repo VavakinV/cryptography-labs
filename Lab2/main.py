@@ -72,7 +72,7 @@ def mod_pow_positive(a, k, m):
             result = mod_mul(result, a, m)
         a = mod_mul(a, a, m)
         k //= 2
-        print(f"{prev_result} * {a_prev} ^ {k_prev} (mod {m}) ≡ {result}{" * " + str(a) + "^" + str(k) if k != 0 else ""} (mod {m})")
+        print(f"{prev_result} * {a_prev} ^ {k_prev} (mod {m}) ≡ {result}{' * ' + str(a) + '^' + str(k) if k != 0 else ''} (mod {m})")
 
     return result
 
