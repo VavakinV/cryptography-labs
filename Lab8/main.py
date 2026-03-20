@@ -4,10 +4,8 @@ import time
 # 1. Реализация ЛРРС
 class LFSR:
     def __init__(self, polynomial_taps, seed):
-        """
-        polynomial_taps: степени x, где коэффициенты многочлена равны 1.
-        seed: начальное заполнение регистра.
-        """
+        # polynomial_taps: степени x, где коэффициенты многочлена равны 1.
+        # seed: начальное заполнение регистра.
         self.taps = polynomial_taps
         self.degree = max(polynomial_taps) 
         self.state = seed & ((1 << self.degree) - 1)
